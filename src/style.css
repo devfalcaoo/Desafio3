@@ -163,14 +163,16 @@ body {
 }
 
 /* Acesso rápido/página atual */
-.c-main__breadcrumb {
-    margin-left: 280px;
+.breadcrumb-item a {
     color: var(--color-red);
     text-align: center;
     text-decoration: underline;
     font-size: 14px;
-    margin-top: 45px;
     margin-bottom: 80px;
+}
+
+ol.breadcrumb {
+    padding: 45px 275px;
 }
 
 /* Lista de navegação */
