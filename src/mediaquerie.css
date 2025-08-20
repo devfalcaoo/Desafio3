@@ -1,0 +1,72 @@
+/* 768px */
+@media (max-width: 768px) {
+
+    /* Padding dos breadcrumbs */
+    ol.breadcrumb {
+        padding: 2rem 4rem;
+    }
+
+    /* Padding do subtítulo da página e da lista de navegação */
+    .c-section__subtitulo {
+        height: auto;
+        padding: 1rem;
+    }
+
+    .nav-list {
+        gap: 1rem; /* Espaçamento entre os links */
+        flex-wrap: wrap; /* Permite que os itens quebrem para a linha de baixo */
+        font-size: 0.875rem; 
+    }
+
+    /* Padding do título do Accordion */
+    .c-subtitulo__accordion {
+        font-size: 1.5rem;
+        padding: 1rem 2rem;
+        text-align: left;
+    }
+
+    /* Ajusta o container do Accordion */
+    .accordion-body {
+        padding: 0 2rem; /* Reduz o padding lateral */
+    }
+
+    .accordion-item {
+        width: 100%; /* Ocupa a largura total disponível */
+    }
+    
+    /* Torna a imagem do mapa responsiva */
+    .accordion-description img {
+        top: 528px;
+        left: 84px;
+        width: 575px;
+        height: 731px;
+    }
+}
+
+
+/* 480px */
+@media (max-width: 480px) {
+
+    /* Logo */
+    .c-logoAnuario {
+        width: 7rem;
+        height: auto;
+    }
+
+    /* Esconde a lista de navegação do subtítulo */
+    .c-section__subtitulo .nav-list {
+        display: none;
+    }
+
+    .c-section__subtitulo {
+        padding: 0.5rem 1rem;
+    }
+
+    .c-section__subtitulo h4 {
+        font-size: 1.25rem;
+    }
+
+    .c-section__subtitulo .nav-list {
+        display: none;
+    }
+}

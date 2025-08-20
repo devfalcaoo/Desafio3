@@ -28,7 +28,7 @@ body {
 
 .c-navbar {
     width: 100%;
-    height: 80px;
+    height: 5rem;
     background-color: var(--color-white);
     display: flex;
     justify-content: space-between;
@@ -41,17 +41,17 @@ body {
 }
 
 #menu-bar {
-  width: 45px;
-  height: 40px;
-  margin: 30px 0 20px 20px;
+  width: 2.813rem;
+  height: 2.5rem;
+  margin: 1.875rem 0 1.25rem 1.25rem;
   cursor: pointer;
 }
 
 .bar {
-  height: 5px;
+  height: 0.313rem;
   width: 100%;
   background-color: var(--color-red);
-  border-radius: 5px;
+  border-radius: 0.313rem;
   transition: 0.3s ease;
 }
 
@@ -60,11 +60,11 @@ body {
 }
 
 #bar1 {
-  transform: translateY(-4px);
+  transform: translateY(-0.25rem);
 }
 
 #bar3 {
-  transform: translateY(4px);
+  transform: translateY(0.25rem);
 }
 
 .nav {
@@ -73,17 +73,17 @@ body {
 }
 
 .nav ul {
-  padding: 0 22px;
+  padding: 0 1.375rem;
 }
 
 .nav li {
   list-style: none;
-  padding: 12px 0;
+  padding: 0.75rem 0;
 }
 
 .nav li a {
   color: var(--color-white);
-  font-size: 16px;
+  font-size: 1rem;
   text-decoration: none;
 }
 
@@ -101,7 +101,7 @@ body {
   z-index: 1;
   width: 0;
   height: 0;
-  margin: 30px 0 20px 20px;
+  margin: 1.875rem 0 1.25rem 1.25rem;
   background: rgba(179, 67, 83, 0.95);
   transition: 0.3s ease;
 }
@@ -115,7 +115,7 @@ body {
 }
 
 .change #bar1 {
-  transform: translateY(4px) rotateZ(-45deg);
+  transform: translateY(0.25rem) rotateZ(-45deg);
 }
 
 .change #bar2 {
@@ -123,25 +123,25 @@ body {
 }
 
 .change #bar3 {
-  transform: translateY(-6px) rotateZ(45deg);
+  transform: translateY(-0.375rem) rotateZ(45deg);
 }
 
 .change-bg {
-  width: 520px;
-  height: 460px;
+  width: 32.5rem;
+  height: 28.75rem;
   transform: translate(-60%,-30%);
 }
 
 /* Logo */
 .c-logoAnuario {
-    width: 139px;
-    height: 51px;
+    width: 8.688rem;
+    height: 3.188rem;
 }
 
 /* Lupa */
 .c-nav_search {
-    width: 40px;
-    height: 40px;
+    width: 2.5rem;
+    height: 2.5rem;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -150,16 +150,16 @@ body {
 /*Subtítulo da página*/
 .c-nav__subtitulo {
     color: var(--color-white);
-    font-size: 18px;
+    font-size: 1.125rem;
     font-weight: 600;
 }
 
 .c-section__subtitulo {
     background-color: var(--color-red);
-    padding: 12px 16px;
-    box-shadow: 0px 3px 6px var(--color-grey-2);
+    padding: 0.75rem 1rem;
+    box-shadow: 0 0.188rem 0.375rem var(--color-grey-2);
     width: auto;
-    height: 80px;
+    height: 5rem;
 }
 
 /* Acesso rápido/página atual */
@@ -167,12 +167,12 @@ body {
     color: var(--color-red);
     text-align: center;
     text-decoration: underline;
-    font-size: 14px;
-    margin-bottom: 80px;
+    font-size: 0.875rem;
+    margin-bottom: 5rem;
 }
 
 ol.breadcrumb {
-    padding: 45px 275px;
+    padding: 2.813rem 17.188rem;
 }
 
 /* Lista de navegação */
@@ -180,10 +180,10 @@ ol.breadcrumb {
     list-style: none;
     color: var(--color-white);
     text-align: center;
-    font-size: 16px;
+    font-size: 1rem;
     display: flex;
-    gap: 30px;
-    padding-top: 6px;
+    gap: 1.875rem;
+    padding-top: 0.375rem;
 }
 
 .nav-link:hover {
@@ -192,31 +192,31 @@ ol.breadcrumb {
 
 /* Subtítulo do Accordion */
 .c-subtitulo__accordion {
-    font-size: 30px;
+    font-size: 1.875rem;
     font-weight: bold;
-    padding: 12px 139px;
-    margin-bottom: 20px;
+    padding: 0.75rem 8.688rem;
+    margin-bottom: 1.25rem;
 }
 
 /* Accordion */
 .accordion-body {
-    padding: 0 257px;
+    padding: 0 16.063rem;
     display: flex;
     flex-direction: column;
 }
 
 .accordion-item {
-    width: 800px;
-    padding-bottom: 20px;
+    width: 50rem;
+    padding-bottom: 1.25rem;
     cursor: pointer;
     border-left: none;
     border-right: none;
 }
 
 .accordion-titulo {
-    padding: 20px;
+    padding: 1.25rem;
     background-color: transparent;
-    font-size: 20.7px;
+    font-size: 1.293rem;
     font-weight: bold;
     color: var(--color-black);
     position: relative;
@@ -226,21 +226,21 @@ ol.breadcrumb {
 .accordion-description {
     background-color: #fff;
     height: 0;
-    padding: 0 20px;
+    padding: 0 1.25rem;
     overflow: hidden;
     transition: 0.4s ease-in-out;
 }
 
 .accordion-description img {
-    top: 616px;
-    left: 333px;
-    width: 610px;
-    height: 775px;
+    top: 38.5rem;
+    left: 20.813rem;
+    width: 38.125rem;
+    height: 48.438rem;
 }
 
 .accordion-item_active .accordion-description {
     height: auto;
-    padding: 20px 20px;
+    padding: 1.25rem 1.25rem;
 }
 
 .accordion-titulo:hover {
@@ -250,6 +250,6 @@ ol.breadcrumb {
 /* Footer */
 .c-footer {
     background-color: var(--color-grey-3);
-    padding: 16px;
+    padding: 1rem;
     color: var(--color-white);
 }
